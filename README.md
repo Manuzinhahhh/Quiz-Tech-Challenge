@@ -4,7 +4,7 @@
 
 **Nome do projeto:** Quiz Tech Challenge
 
-**Integrante:** Emanuelly Montelo dos Sntos
+**Integrante:** Emanuelly Montelo dos Santos
 
 **Trilha:** Desenvolvimento Mobile
 
@@ -35,7 +35,7 @@ A Inteligência Artificial foi utilizada como ferramenta de apoio durante o dese
 
 **O que foi adaptado:** as sugestões foram analisadas e adaptadas de acordo com a proposta do quiz. O código foi organizado em arquivos separados, foram acrescentadas explicações para as perguntas e criados testes para verificar as funções.
 
-**Como o resultado foi verificado:** o projeto foi executado utilizando o comando `dart run` e os testes foram realizados com `dart test`. Os seis testes foram aprovados, confirmando o funcionamento das funções testadas.
+**Como o resultado foi verificado:** os testes foram realizados utilizando o comando `dart test`. Os seis testes foram aprovados, confirmando o funcionamento das funções testadas. A execução completa do quiz pode ser verificada utilizando `dart run`.
 
 ## 4. Considerações finais
 
